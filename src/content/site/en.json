@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "title": "FixTern | Laptop Repair in Basaksehir, Istanbul",
+    "description": "Laptop repair in Basaksehir, Istanbul: screens, batteries, keyboards, charging ports, virus removal, data recovery, upgrades, fan cleaning, OS reinstallation and motherboard repair.",
+    "locale": "en_GB"
+  },
+  "topbar": {
+    "notice": "Laptop repairs",
+    "hours": "Call to confirm hours"
+  },
+  "nav": {
+    "emergency": "Urgent Repair",
+    "repairs": "Repairs & Upgrades",
+    "renovations": "Data Recovery",
+    "landlords": "Virus Removal",
+    "commercial": "Motherboard Repair",
+    "about": "About us",
+    "allTrades": "All Services",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Laptop not working?",
+    "text": "Tell us the problem and book a repair."
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a booking",
+    "viewServices": "View all our services",
+    "readArticle": "Read Article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to the home page",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "FixTern.\nLaptop repair in Basaksehir.",
+    "text": "Screens, batteries, keyboards, ports, virus removal and more.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "I need help with",
+    "formValue": "laptop screen",
+    "formCta": "Request a repair",
+    "features": [
+      {
+        "label": "Screen, battery, keyboard"
+      },
+      {
+        "label": "Virus removal"
+      },
+      {
+        "label": "Data recovery"
+      },
+      {
+        "label": "Basaksehir, Istanbul"
+      }
+    ]
+  },
+  "services": {
+    "label": "OUR SERVICES",
+    "title": "Laptop repair services",
+    "intro": "Screens, batteries, keyboards, ports, virus removal, data recovery and more.",
+    "explore": "Explore",
+    "empty": "Can't see the service you're looking for?",
+    "emptyCta": "View all our services",
+    "badge": "Service",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a repair",
+    "bookText": "Tell us what's wrong and we'll confirm the next step."
+  },
+  "emergency": {
+    "title": "Laptop stopped working? Call FixTern",
+    "text": "Tell us the problem. We'll check it and",
+    "textStrong": "confirm the next step.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "FixTern laptop repair in Basaksehir"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "Customer reviews",
+    "intro": "Real reviews will appear here when we have them.",
+    "introStrong": "",
+    "introAfter": "",
+    "items": []
+  },
+  "stats": {
+    "title": "How FixTern works...",
+    "items": [
+      {
+        "value": "1",
+        "text": "One team for your laptop repair.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "10",
+        "text": "Laptop services we cover.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "1",
+        "text": "Location in Basaksehir, Istanbul.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Screens",
+        "note": "Repaired"
+      },
+      {
+        "name": "Batteries",
+        "note": "Replaced"
+      },
+      {
+        "name": "Keyboards",
+        "note": "Repaired"
+      },
+      {
+        "name": "Ports",
+        "note": "Repaired"
+      },
+      {
+        "name": "Virus removal",
+        "note": "Cleaned up"
+      },
+      {
+        "name": "Data recovery",
+        "note": "Recovered"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "FixTern\nBasaksehir",
+    "title": "Where we work",
+    "text": "Have a laptop issue? Call us or",
+    "linkLabel": "view all locations",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your district",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "FixTern laptop repair in Basaksehir",
+    "badge": "Local service",
+    "intro": "We repair laptops in Basaksehir, Istanbul. Call to ask about our services and next steps.",
+    "areas": "Service areas",
+    "servicesIn": "Services we offer in {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your district",
+    "search": "Search",
+    "bandTitle": "Serving Basaksehir, Istanbul"
+  },
+  "why": {
+    "eyebrow": "WHY FIXTERN",
+    "title": "We make laptop repair simple",
+    "items": [
+      {
+        "title": "Clear communication",
+        "text": "Tell us what's wrong and we'll explain the next step.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Local in Basaksehir",
+        "text": "Based in Basaksehir, Istanbul.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "All laptop services",
+        "text": "Screens, batteries, keyboards, ports, virus removal and more.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Straight answers",
+        "text": "Ask us what your laptop needs before work starts.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Laptop running slow?",
+    "text": "Tell us the symptoms and we'll check what's wrong.",
+    "note": "Book a repair.",
+    "cta": "BOOK A REPAIR",
+    "badgeTop": "BOOK",
+    "badgeBig": "FIX",
+    "badgeBottom": "NOW",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Laptop repair at FixTern"
+  },
+  "blog": {
+    "title": "Laptop repair news and tips",
+    "text": "Laptop tips and FixTern updates.",
+    "cta": "View all articles",
+    "read": "Read Article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "Need your laptop fixed?",
+    "text": "Tell us what's wrong. Call now to",
+    "textStrong": "book a repair.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "FixTern laptop repair support"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book a laptop repair",
+    "intro": "Tell us what's wrong with your laptop. We'll confirm the next step.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "District",
+      "service": "What do you need help with?",
+      "message": "Tell us a little more",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your repair."
+    },
+    "details": [
+      {
+        "label": "Phone",
+        "value": "Contact by phone"
+      },
+      {
+        "label": "Email",
+        "value": "Message via the form"
+      },
+      {
+        "label": "Office",
+        "value": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Hours",
+        "value": "Call to confirm"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "Fast laptop repair in Basaksehir",
+    "intro": "FixTern fixes laptops fast: screens, batteries, keyboards, ports, and virus trouble. Based in Basaksehir, Istanbul. Bring your laptop in or get in touch — we find the fault and fix it properly.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "A FixTern technician at the repair bench",
+    "values": [
+      {
+        "title": "One team, every repair",
+        "text": "Screens, batteries, keyboards, ports, virus removal, data recovery and board-level work under one roof, so you don't chase three shops for one laptop."
+      },
+      {
+        "title": "Explained before we start",
+        "text": "We tell you what's wrong and what it takes before we touch anything. No surprises when you come to collect."
+      },
+      {
+        "title": "Careful with your machine",
+        "text": "Anti-static benches, labelled screws, your data handled with care. We work on personal and work laptops every day."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "10",
+        "text": "Laptop services under one roof"
+      },
+      {
+        "value": "7",
+        "text": "Days a week we answer the phone"
+      },
+      {
+        "value": "4",
+        "text": "Steps from drop-off to pickup"
+      },
+      {
+        "value": "1",
+        "text": "Team handling your laptop"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Ten laptop services, one workshop",
+      "intro": "Every service is done in-house by our own technicians. Pick a repair to see what's covered and how we can help your laptop."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "News and updates",
+      "intro": "Laptop care advice from the people who do the repairs."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About FixTern",
+      "intro": "A Basaksehir laptop repair shop built on fixing things fast."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we'll get back to you as soon as we can."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find a service, a guide or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREAS",
+      "title": "Areas we serve",
+      "intro": "Based in Basaksehir, Istanbul. Local shop, local knowledge."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up for laptop care tips, updates and offers",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "FixTern\nBasaksehir\nIstanbul",
+    "columns": [
+      {
+        "title": "Urgent Laptop Help",
+        "links": [
+          {
+            "label": "Cooling Fan Cleaning",
+            "href": "/services/sogutma-fani-temizligi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Data Recovery",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Virus Removal",
+            "href": "/services/virus-temizleme/"
+          },
+          {
+            "label": "Charging Port Repair",
+            "href": "/services/sarj-portu-onarimi/"
+          },
+          {
+            "label": "Diagnostics",
+            "href": "/services/ariza-tespiti/"
+          },
+          {
+            "label": "Keyboard Repair",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Laptop Screen Repair",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "OS Reinstallation",
+            "href": "/services/isletim-sistemi-kurulumu/"
+          },
+          {
+            "label": "Hardware Upgrade",
+            "href": "/services/donanim-yukseltme/"
+          },
+          {
+            "label": "All Services",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Cooling Fan Cleaning",
+            "href": "/services/sogutma-fani-temizligi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Data Recovery",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Virus Removal",
+            "href": "/services/virus-temizleme/"
+          },
+          {
+            "label": "Charging Port Repair",
+            "href": "/services/sarj-portu-onarimi/"
+          },
+          {
+            "label": "Diagnostics",
+            "href": "/services/ariza-tespiti/"
+          },
+          {
+            "label": "Keyboard Repair",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Laptop Screen Repair",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "OS Reinstallation",
+            "href": "/services/isletim-sistemi-kurulumu/"
+          },
+          {
+            "label": "Hardware Upgrade",
+            "href": "/services/donanim-yukseltme/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about/"
+          },
+          {
+            "label": "News and Updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "Our Workshop",
+            "href": "/about/"
+          },
+          {
+            "label": "Get a Quote",
+            "href": "/contact/"
+          },
+          {
+            "label": "Customer Services",
+            "href": "/contact/"
+          },
+          {
+            "label": "Locations",
+            "href": "/locations/"
+          },
+          {
+            "label": "Business Laptop Service",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All Rights Reserved.",
+    "company": "Basaksehir, Istanbul",
+    "network": "Part of"
+  },
+  "notFound": {
+    "title": "This page needs a reboot",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptop trouble right now?",
+      "text": "Call now to stop further damage. Tell us what your laptop is doing and we'll say what to do next — bring it in or book a repair.",
+      "callLabel": "Call us about urgent laptop trouble",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "A FixTern technician taking a call about a laptop fault"
+    },
+    "repairs": {
+      "label": "CORE SERVICES",
+      "cta": "Speak to a technician"
+    },
+    "about": {
+      "title": "About us",
+      "text": "FixTern fixes laptops fast in Basaksehir, Istanbul. Screens, batteries, keyboards, ports, virus trouble and more — see how we work and what we cover.",
+      "label": "USEFUL LINKS",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "A FixTern technician at the contact desk"
+    },
+    "allTrades": {
+      "title": "Ten laptop services, one team",
+      "text": "Ten services, one workshop. Pick the one you need.",
+      "cta": "View all our services"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find a service, a guide or a page.",
+    "placeholder": "Search services and articles",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched that search. Try a repair name, like “screen” or “battery”.",
+    "kindService": "Service",
+    "kindArticle": "Article"
+  },
+  "tagline": "Laptop repair you can trust in Basaksehir, Istanbul.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Laptop repair in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}

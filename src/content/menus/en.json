@@ -1,0 +1,442 @@
+{
+  "header": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Cooling Fan Cleaning",
+          "href": "/services/sogutma-fani-temizligi/"
+        },
+        {
+          "label": "Motherboard Repair",
+          "href": "/services/anakart-onarimi/"
+        },
+        {
+          "label": "Data Recovery",
+          "href": "/services/veri-kurtarma/"
+        },
+        {
+          "label": "Virus Removal",
+          "href": "/services/virus-temizleme/"
+        },
+        {
+          "label": "Charging Port Repair",
+          "href": "/services/sarj-portu-onarimi/"
+        },
+        {
+          "label": "Diagnostics",
+          "href": "/services/ariza-tespiti/"
+        },
+        {
+          "label": "Keyboard Repair",
+          "href": "/services/klavye-onarimi/"
+        },
+        {
+          "label": "Laptop Screen Repair",
+          "href": "/services/ekran-onarimi/"
+        },
+        {
+          "label": "Battery Replacement",
+          "href": "/services/batarya-degisimi/"
+        },
+        {
+          "label": "OS Reinstallation",
+          "href": "/services/isletim-sistemi-kurulumu/"
+        },
+        {
+          "label": "Hardware Upgrade",
+          "href": "/services/donanim-yukseltme/"
+        }
+      ]
+    },
+    {
+      "label": "Repairs & Installations",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Cooling Fan Cleaning",
+          "href": "/services/sogutma-fani-temizligi/",
+          "children": [
+            {
+              "label": "Fan Dust Clean",
+              "href": "/services/sogutma-fani-temizligi/#fan-dust-clean"
+            },
+            {
+              "label": "Thermal Paste Swap",
+              "href": "/services/sogutma-fani-temizligi/#thermal-paste-swap"
+            },
+            {
+              "label": "Overheating Fix",
+              "href": "/services/sogutma-fani-temizligi/#overheating-fix"
+            },
+            {
+              "label": "Vent Cleaning",
+              "href": "/services/sogutma-fani-temizligi/#vent-cleaning"
+            },
+            {
+              "label": "Heatsink Service",
+              "href": "/services/sogutma-fani-temizligi/#heatsink-service"
+            },
+            {
+              "label": "Fan Replacement",
+              "href": "/services/sogutma-fani-temizligi/#fan-replacement"
+            }
+          ]
+        },
+        {
+          "label": "Motherboard Repair",
+          "href": "/services/anakart-onarimi/",
+          "children": [
+            {
+              "label": "Board-Level Fix",
+              "href": "/services/anakart-onarimi/#board-level-fix"
+            },
+            {
+              "label": "Chip Reballing",
+              "href": "/services/anakart-onarimi/#chip-reballing"
+            },
+            {
+              "label": "Power Circuit Repair",
+              "href": "/services/anakart-onarimi/#power-circuit-repair"
+            },
+            {
+              "label": "BIOS Recovery",
+              "href": "/services/anakart-onarimi/#bios-recovery"
+            },
+            {
+              "label": "Short Circuit Fix",
+              "href": "/services/anakart-onarimi/#short-circuit-fix"
+            },
+            {
+              "label": "Controller Replacement",
+              "href": "/services/anakart-onarimi/#controller-replacement"
+            }
+          ]
+        },
+        {
+          "label": "Data Recovery",
+          "href": "/services/veri-kurtarma/",
+          "children": [
+            {
+              "label": "Deleted File Recovery",
+              "href": "/services/veri-kurtarma/#deleted-file-recovery"
+            },
+            {
+              "label": "Drive Clone",
+              "href": "/services/veri-kurtarma/#drive-clone"
+            },
+            {
+              "label": "SSD Recovery",
+              "href": "/services/veri-kurtarma/#ssd-recovery"
+            },
+            {
+              "label": "Crashed Disk Rescue",
+              "href": "/services/veri-kurtarma/#crashed-disk-rescue"
+            },
+            {
+              "label": "Photo Recovery",
+              "href": "/services/veri-kurtarma/#photo-recovery"
+            },
+            {
+              "label": "Backup Setup",
+              "href": "/services/veri-kurtarma/#backup-setup"
+            }
+          ]
+        },
+        {
+          "label": "Virus Removal",
+          "href": "/services/virus-temizleme/",
+          "children": [
+            {
+              "label": "Malware Cleanup",
+              "href": "/services/virus-temizleme/#malware-cleanup"
+            },
+            {
+              "label": "Adware Removal",
+              "href": "/services/virus-temizleme/#adware-removal"
+            },
+            {
+              "label": "Browser Hijack Fix",
+              "href": "/services/virus-temizleme/#browser-hijack-fix"
+            },
+            {
+              "label": "Security Scan",
+              "href": "/services/virus-temizleme/#security-scan"
+            },
+            {
+              "label": "Antivirus Setup",
+              "href": "/services/virus-temizleme/#antivirus-setup"
+            },
+            {
+              "label": "Ransomware Recovery",
+              "href": "/services/virus-temizleme/#ransomware-recovery"
+            }
+          ]
+        },
+        {
+          "label": "Charging Port Repair",
+          "href": "/services/sarj-portu-onarimi/",
+          "children": [
+            {
+              "label": "Port Resoldering",
+              "href": "/services/sarj-portu-onarimi/#port-resoldering"
+            },
+            {
+              "label": "DC Jack Swap",
+              "href": "/services/sarj-portu-onarimi/#dc-jack-swap"
+            },
+            {
+              "label": "USB-C Port Fix",
+              "href": "/services/sarj-portu-onarimi/#usb-c-port-fix"
+            },
+            {
+              "label": "Charger Diagnostics",
+              "href": "/services/sarj-portu-onarimi/#charger-diagnostics"
+            },
+            {
+              "label": "Power Board Repair",
+              "href": "/services/sarj-portu-onarimi/#power-board-repair"
+            },
+            {
+              "label": "Loose Port Fix",
+              "href": "/services/sarj-portu-onarimi/#loose-port-fix"
+            }
+          ]
+        },
+        {
+          "label": "Diagnostics",
+          "href": "/services/ariza-tespiti/",
+          "children": [
+            {
+              "label": "Device Won't Turn On",
+              "href": "/services/ariza-tespiti/#device-won-t-turn-on"
+            },
+            {
+              "label": "Overheating Check",
+              "href": "/services/ariza-tespiti/#overheating-check"
+            },
+            {
+              "label": "Charging Test",
+              "href": "/services/ariza-tespiti/#charging-test"
+            },
+            {
+              "label": "Performance Test",
+              "href": "/services/ariza-tespiti/#performance-test"
+            },
+            {
+              "label": "Fan and Noise Check",
+              "href": "/services/ariza-tespiti/#fan-and-noise-check"
+            },
+            {
+              "label": "Info Before Repair",
+              "href": "/services/ariza-tespiti/#info-before-repair"
+            }
+          ]
+        },
+        {
+          "label": "Keyboard Repair",
+          "href": "/services/klavye-onarimi/",
+          "children": [
+            {
+              "label": "Key Replacement",
+              "href": "/services/klavye-onarimi/#key-replacement"
+            },
+            {
+              "label": "Keyboard Swap",
+              "href": "/services/klavye-onarimi/#keyboard-swap"
+            },
+            {
+              "label": "Stuck Key Fix",
+              "href": "/services/klavye-onarimi/#stuck-key-fix"
+            },
+            {
+              "label": "Backlight Repair",
+              "href": "/services/klavye-onarimi/#backlight-repair"
+            },
+            {
+              "label": "Liquid Damage Clean",
+              "href": "/services/klavye-onarimi/#liquid-damage-clean"
+            },
+            {
+              "label": "Trackpad Repair",
+              "href": "/services/klavye-onarimi/#trackpad-repair"
+            }
+          ]
+        },
+        {
+          "label": "Laptop Screen Repair",
+          "href": "/services/ekran-onarimi/",
+          "children": [
+            {
+              "label": "Cracked Screen Fix",
+              "href": "/services/ekran-onarimi/#cracked-screen-fix"
+            },
+            {
+              "label": "LCD Replacement",
+              "href": "/services/ekran-onarimi/#lcd-replacement"
+            },
+            {
+              "label": "Touchscreen Repair",
+              "href": "/services/ekran-onarimi/#touchscreen-repair"
+            },
+            {
+              "label": "Backlight Repair",
+              "href": "/services/ekran-onarimi/#backlight-repair"
+            },
+            {
+              "label": "Hinge Repair",
+              "href": "/services/ekran-onarimi/#hinge-repair"
+            },
+            {
+              "label": "Display Cable Swap",
+              "href": "/services/ekran-onarimi/#display-cable-swap"
+            }
+          ]
+        },
+        {
+          "label": "Battery Replacement",
+          "href": "/services/batarya-degisimi/",
+          "children": [
+            {
+              "label": "New Battery Install",
+              "href": "/services/batarya-degisimi/#new-battery-install"
+            },
+            {
+              "label": "Battery Life Test",
+              "href": "/services/batarya-degisimi/#battery-life-test"
+            },
+            {
+              "label": "Charging Diagnostics",
+              "href": "/services/batarya-degisimi/#charging-diagnostics"
+            },
+            {
+              "label": "Battery Cell Swap",
+              "href": "/services/batarya-degisimi/#battery-cell-swap"
+            },
+            {
+              "label": "Power Adapter Check",
+              "href": "/services/batarya-degisimi/#power-adapter-check"
+            },
+            {
+              "label": "Battery Calibration",
+              "href": "/services/batarya-degisimi/#battery-calibration"
+            }
+          ]
+        },
+        {
+          "label": "OS Reinstallation",
+          "href": "/services/isletim-sistemi-kurulumu/",
+          "children": [
+            {
+              "label": "Windows Reinstall",
+              "href": "/services/isletim-sistemi-kurulumu/#windows-reinstall"
+            },
+            {
+              "label": "Driver Setup",
+              "href": "/services/isletim-sistemi-kurulumu/#driver-setup"
+            },
+            {
+              "label": "System Restore",
+              "href": "/services/isletim-sistemi-kurulumu/#system-restore"
+            },
+            {
+              "label": "Dual Boot Setup",
+              "href": "/services/isletim-sistemi-kurulumu/#dual-boot-setup"
+            },
+            {
+              "label": "Fresh Install",
+              "href": "/services/isletim-sistemi-kurulumu/#fresh-install"
+            },
+            {
+              "label": "Activation Help",
+              "href": "/services/isletim-sistemi-kurulumu/#activation-help"
+            }
+          ]
+        },
+        {
+          "label": "Hardware Upgrade",
+          "href": "/services/donanim-yukseltme/",
+          "children": [
+            {
+              "label": "SSD Upgrade",
+              "href": "/services/donanim-yukseltme/#ssd-upgrade"
+            },
+            {
+              "label": "RAM Upgrade",
+              "href": "/services/donanim-yukseltme/#ram-upgrade"
+            },
+            {
+              "label": "CPU Paste Swap",
+              "href": "/services/donanim-yukseltme/#cpu-paste-swap"
+            },
+            {
+              "label": "New Battery Fit",
+              "href": "/services/donanim-yukseltme/#new-battery-fit"
+            },
+            {
+              "label": "Wi-Fi Card Upgrade",
+              "href": "/services/donanim-yukseltme/#wi-fi-card-upgrade"
+            },
+            {
+              "label": "Storage Expansion",
+              "href": "/services/donanim-yukseltme/#storage-expansion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About us",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Contact Us",
+          "href": "/contact/"
+        },
+        {
+          "label": "Locations",
+          "href": "/locations/"
+        },
+        {
+          "label": "About Us",
+          "href": "/about/"
+        },
+        {
+          "label": "News & Updates",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "All Trades",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/"
+    },
+    {
+      "label": "Our Services",
+      "href": "/services/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "News",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/"
+    }
+  ]
+}

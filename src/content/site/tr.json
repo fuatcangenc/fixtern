@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "title": "Meridian Plumbers | Londra'da Sıhhi Tesisat, Isıtma ve Elektrik Onarımı",
+    "description": "Londra'nın ısıtma, sıhhi tesisat, elektrik, kanalizasyon, marangozluk, çatı kaplama ve daha fazlası için onarım ve bakım ekibi. Bir saatlik acil müdahale, 7/24, tüm işlemler tek çatı altında.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "24 saat ve acil durumlar",
+    "hours": "Haftanın 7 günü 24 saat açık"
+  },
+  "nav": {
+    "emergency": "Acil Durum Onarımları",
+    "repairs": "Onarımlar ve Kurulumlar",
+    "renovations": "Tadilatlar",
+    "landlords": "Ev sahipleri",
+    "commercial": "Ticari",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm İşlemler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Banyo kurulumlarında %10 indirim.",
+    "text": "Ay sonundan önce banyo onarımınızı yaptırın"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Rezervasyon talep et",
+    "viewServices": "Tüm hizmetlerimizi görüntüleyin",
+    "readArticle": "Makaleyi Oku",
+    "viewAllArticles": "Tüm makaleleri görüntüle",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya geri dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Meridian Plumbers.\nLondra için kuruldu.",
+    "text": "Isıtma, sıhhi tesisat, elektrik, drenaj, marangozluk, çatı kaplama ve daha fazlası.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "klima",
+    "formCta": "Rezervasyon talep et",
+    "features": [
+      {
+        "label": "1 saat Yanıt Süresi*"
+      },
+      {
+        "label": "7/24 Ulaşılabilirlik"
+      },
+      {
+        "label": "45 Yılı Aşkın Deneyim"
+      },
+      {
+        "label": "Tüm İşlemler Tek Çatı Altında"
+      }
+    ]
+  },
+  "services": {
+    "label": "İŞLERİMİZ",
+    "title": "Her ev hizmeti için yerel uzmanlar",
+    "intro": "Damlayan bir musluktan tamamen yeniden kablolamaya kadar, bir evin size sunduğu işler için tek bir ekip.",
+    "explore": "Keşfet",
+    "empty": "Aradığınız hizmeti göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne beklenebilir?",
+    "bookTitle": "Ziyaret rezervasyonu yapın",
+    "bookText": "Bize neler olduğunu anlatın; biz de genellikle bir saat içinde bir mühendisi onaylayacağız."
+  },
+  "emergency": {
+    "title": "Acil bir durum mu var? biz müsaitiz\n7/24",
+    "text": "Acil bir durumda 1 saat içinde varmayı hedefliyoruz. Şimdi arayın",
+    "textStrong": "dakikalar içinde rezervasyon yapın.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Geceleri Londra caddesinde bir Meridian minibüsü"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimizin söyledikleri...",
+    "intro": "Gerçek insanlar, gerçek yorumlar. olmaktan gurur duyuyoruz",
+    "introStrong": "Mükemmel olarak değerlendirildi",
+    "introAfter": "Trustpilot'taki müşterilerimiz tarafından.",
+    "items": []
+  },
+  "stats": {
+    "title": "Rakamlarımız kendi adına konuşuyor...",
+    "items": [
+      {
+        "value": "85%",
+        "text": "İlk seferde düzeltme oranı. Tüm onarımları aynı gün içinde çözmeyi hedefliyoruz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "100.000+",
+        "text": "Her yıl Londra genelinde tamamlanan işler.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "230+",
+        "text": "Esnaf Londra'nın 32 ilçesinin tamamında görev yaptı.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "GÜZEL",
+        "note": "Onaylandı\nYüklenici"
+      },
+      {
+        "name": "Gaz Kasası",
+        "note": "Kayıtlı"
+      },
+      {
+        "name": "Güvenli Yüklenici",
+        "note": "Onaylandı"
+      },
+      {
+        "name": "ŞAS",
+        "note": "Akredite"
+      },
+      {
+        "name": "NFRC",
+        "note": "Çatı kaplama mükemmelliğinde lider"
+      },
+      {
+        "name": "FMB",
+        "note": "Usta İnşaatçılar"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "İçin tasarlandı\nLondra",
+    "title": "Hizmet verdiğimiz alanlar",
+    "text": "Başlamaya hazır mısınız? Posta kodunuzu girin veya",
+    "linkLabel": "tüm konumları görüntüle",
+    "linkHref": "/locations/",
+    "placeholder": "Posta kodunuzu girin",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Meridian minibüsü ve Londra silueti",
+    "badge": "Hizmet alanları",
+    "intro": "Şehrin dört bir yanına konuşlanmış mühendislerimizle Londra'nın her ilçesini kapsıyoruz. Yerel müdahale süreleri, yol tarifleri ve orada en çok yaptığımız onarımlar için bölgenizi seçin.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place}'da sunduğumuz hizmetler",
+    "whereWeOffer": "{service}'yi nerede sunuyoruz?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifleri ve yerel ayrıntılar",
+    "all": "Tüm alanları görüntüle",
+    "postcode": "Posta kodunuzu girin",
+    "search": "Ara",
+    "bandTitle": "Londra'nın 32 ilçesinin tamamına hizmet veriyor"
+  },
+  "why": {
+    "eyebrow": "LONDRA NEDEN BİZİ SEÇTİ?",
+    "title": "Bize ihtiyacınız olduğunda yanınızdayız",
+    "items": [
+      {
+        "title": "7/24 Ulaşılabilirlik",
+        "text": "Gece veya gündüz her zaman buradayız ve çağrınıza cevap vermeye hazırız.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "1 Saatlik Yanıt",
+        "text": "Londra genelinde 230'dan fazla minibüsle en önemli anlarda hızlı hareket ediyoruz.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "45 Yılı Aşkın Deneyim",
+        "text": "45 yılı aşkın süredir müşterilerimize güvenebilecekleri hizmetler sunarak yardımcı oluyoruz.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Haftanın 7 Günü Aynı Fiyatlar",
+        "text": "Programınıza uygun fiyatlar. Hiçbir gizli maliyet veya ek ücret yoktur.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Banyo kurulumlarında %10 indirim",
+    "text": "Ay sonundan önce %10 indirimli kurulumlarla hayalinizdeki banyonun kurulumunu yaptırın. Yalnızca sınırlı süre.",
+    "note": "Şartlar ve Koşullar geçerlidir.",
+    "cta": "DAHA FAZLA BİLGİ EDİNİN",
+    "badgeTop": "AL",
+    "badgeBig": "10%",
+    "badgeBottom": "KAPALI",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Bağımsız küvetli yeni kurulmuş bir banyo"
+  },
+  "blog": {
+    "title": "En son haberler ve güncellemeler",
+    "text": "Tavsiye mi arıyorsunuz? Yararlı mülk bakımı ipuçlarımızı ve ipuçlarımızı okuyun ve Meridian Plumbers ile güncel kalın.",
+    "cta": "Tüm makaleleri görüntüle",
+    "read": "Makaleyi Oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz makale yok."
+  },
+  "finalCta": {
+    "title": "7/24 yardım etmek için buradayız",
+    "text": "45 yılı aşkın tecrübemizle işi bitirmek için bize güvenebilirsiniz. Şimdi arayın",
+    "textStrong": "dakikalar içinde servis rezervasyonu yapın.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Bir Meridian müşteri hizmetleri danışmanı aramayı yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Bir mühendise rezervasyon yaptırın",
+    "intro": "Bize neler olduğunu anlat. Telefona günün 24 saati cevap veriyoruz ve genellikle bir saat içinde ziyareti onaylıyoruz.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Posta kodu",
+      "service": "Hangi konuda yardıma ihtiyacınız var?",
+      "message": "Bize biraz daha fazlasını anlat",
+      "submit": "İstek gönder",
+      "note": "Bu ayrıntıları yalnızca ziyaretinizi düzenlemek için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "020 7946 0958"
+      },
+      {
+        "label": "E-posta",
+        "value": "merhaba@meridianplumbers.co.uk"
+      },
+      {
+        "label": "Ofis",
+        "value": "12 Vauxhall Köprüsü Yolu, Londra SW1V 1AA"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü, günün 24 saati"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Londra'yı tamir etmekle geçen kırk yıl",
+    "intro": "Bir minibüs ve bir telefon rehberiyle başladık. Bugün 230'dan fazla mühendis her ilçede çalışıyor ve söz değişmedi: Yapacağımızı söylediğimizde gelin, gerektiği gibi onarın ve mekanı temiz bırakın.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "Bir çağrı için gelen Meridian mühendisi",
+    "values": [
+      {
+        "title": "Bir takım, her takas",
+        "text": "Sıhhi tesisat, ısıtma, elektrik, drenaj, marangozluk, çatı kaplama ve inşaat işleri tek çatı altında; böylece kimse tek bir iş için üç şirketi kovalamak zorunda kalmıyor."
+      },
+      {
+        "title": "Başlamadan önce alıntılandı",
+        "text": "Telefonda fiyatı alırsınız ve faturada da aynı fiyatı alırsınız. Çağrı sürprizleri yok, hafta sonu ek ücreti yok."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Toz çarşafları indirildi, ayakkabılar çıkarıldı, çöpler götürüldü. Mühendislerimiz her gün çocukların, evcil hayvanların ve vardiyalı çalışanların bulunduğu evlerde çalışıyor."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "1979",
+        "text": "İlk minibüsün yola çıktığı yıl"
+      },
+      {
+        "value": "230+",
+        "text": "32 ilçedeki mühendisler"
+      },
+      {
+        "value": "100.000+",
+        "text": "Her yıl tamamlanan işler"
+      },
+      {
+        "value": "4.9",
+        "text": "Müşterilerimizden gelen ortalama puan"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Tüm işlemler tek çatı altında",
+      "intro": "Her hizmet taşeronlarımız tarafından değil, kendi mühendislerimiz tarafından verilmektedir. Neyin kapsam dahilinde olduğunu, maliyetinin ne kadar olduğunu ve size ne kadar çabuk ulaşabileceğimizi görmek için bir işlem seçin."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "İşi yapan kişilerden mülk bakımı tavsiyesi."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "Meridian Plumbers Hakkında",
+      "intro": "Londra'da zamanında onarım üzerine kurulu bir onarım şirketi."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu gönderin; bir saat içinde size geri döneceğiz."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, bir rehber veya bir sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Yerel mühendisler, yerel bilgi."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "En son haberleri, güncellemeleri ve özel teklifleri almak için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "Meridian Plumbers Limited\nMeridian House\n1 Sail Street\nLondon",
+    "columns": [
+      {
+        "title": "Acil Durum Onarımları",
+        "links": [
+          {
+            "label": "Soğutma fanı temizliği",
+            "href": "/services/sogutma-fani-temizligi/"
+          },
+          {
+            "label": "Anakart onarımı",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Veri kurtarma",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Virüs temizleme",
+            "href": "/services/virus-temizleme/"
+          },
+          {
+            "label": "Şarj portu onarımı",
+            "href": "/services/sarj-portu-onarimi/"
+          },
+          {
+            "label": "Arıza tespiti",
+            "href": "/services/ariza-tespiti/"
+          },
+          {
+            "label": "Klavye onarımı",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Ekran onarımı",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "İşletim sistemi kurulumu",
+            "href": "/services/isletim-sistemi-kurulumu/"
+          },
+          {
+            "label": "Donanım yükseltme",
+            "href": "/services/donanim-yukseltme/"
+          },
+          {
+            "label": "Acil Servisler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Soğutma fanı temizliği",
+            "href": "/services/sogutma-fani-temizligi/"
+          },
+          {
+            "label": "Anakart onarımı",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Veri kurtarma",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Virüs temizleme",
+            "href": "/services/virus-temizleme/"
+          },
+          {
+            "label": "Şarj portu onarımı",
+            "href": "/services/sarj-portu-onarimi/"
+          },
+          {
+            "label": "Arıza tespiti",
+            "href": "/services/ariza-tespiti/"
+          },
+          {
+            "label": "Klavye onarımı",
+            "href": "/services/klavye-onarimi/"
+          },
+          {
+            "label": "Ekran onarımı",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Batarya değişimi",
+            "href": "/services/batarya-degisimi/"
+          },
+          {
+            "label": "İşletim sistemi kurulumu",
+            "href": "/services/isletim-sistemi-kurulumu/"
+          },
+          {
+            "label": "Donanım yükseltme",
+            "href": "/services/donanim-yukseltme/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Kariyer",
+            "href": "/about/"
+          },
+          {
+            "label": "Oranlar",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Konumlar",
+            "href": "/locations/"
+          },
+          {
+            "label": "Ev Sahibi Hizmetleri",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "Şirket Numarası: 01234567 | KDV Numarası: 000 0000 00",
+    "network": "Bir kısmı"
+  },
+  "notFound": {
+    "title": "Bu sayfa sızıntıya neden oldu",
+    "text": "Aradığınız sayfa burada değil. Taşınmış olabilir veya bağlantı güncelliğini kaybetmiş olabilir.",
+    "home": "Ana sayfaya geri dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Evde acil durum mu var?",
+      "text": "Daha fazla hasarı önlemek için hemen arayın. Tüm işlemleri tek bir çatı altında toplayarak, acil durumunuzu çözmek için bir saat içinde yanınızda olmayı hedefliyoruz.",
+      "callLabel": "Acil Durumlarda Bizi 7/24 Arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Bir Meridyen danışmanı acil durum çağrısı alıyor"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir mühendisle konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "45 yılı aşkın süredir Londra'daki ev ve işyerlerine hizmet vermekteyiz. Müşterilerimize olan bağlılığımızın ve işçiliğimizin bizi nasıl şehrin en güvenilir bakım şirketlerinden biri haline getirdiğini görün.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "İletişim merkezinde bir Meridian danışmanı"
+    },
+    "allTrades": {
+      "title": "Tüm işlemler tek çatı altında",
+      "text": "On bir takas, bir takım. İhtiyacınız olan hizmeti seçin.",
+      "cta": "Tüm hizmetlerimizi görüntüleyin"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet, bir rehber veya bir sayfa bulun.",
+    "placeholder": "Hizmetleri ve makaleleri arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen hiçbir şey yok. \"Kazan\" veya \"drenaj\" gibi bir ticari adı deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Makale"
+  },
+  "tagline": "Londra'nın güvenilir tamir ve bakım ekibi.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde onarım",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}
